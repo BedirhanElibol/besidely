@@ -40,7 +40,7 @@ Bunların hepsini dosya olarak dışa aktarabilir (Ben → Gizlilik ve veri → 
 
 ### 3.1 Anonim hesap
 
-Uygulama sunucumuza ilk kez ihtiyaç duyduğunda (yapay zekâ yardımcısı, Birlikte odaları, Plus kontrolü) Supabase'te anonim bir hesap açar. E-posta, şifre ya da telefon numarası yoktur. Hesap; rastgele bir kullanıcı kimliği ve telefonun güvenli deposunda (Keychain) tutulan bir oturum anahtarından ibarettir.
+Uygulama sunucumuza ilk kez ihtiyaç duyduğunda (yapay zekâ yardımcısı, Birlikte odaları, Plus kontrolü) Supabase'te anonim bir hesap açar. E-posta, şifre ya da telefon numarası yoktur. Hesap; rastgele bir kullanıcı kimliği ve telefonun güvenli deposunda (iPhone'da Keychain, Android'de Keystore) tutulan bir oturum anahtarından ibarettir.
 
 Amaç: yapay zekâ kullanımını saymak, odalara katılmanı sağlamak ve Plus aboneliğini sana bağlamak.
 
