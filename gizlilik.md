@@ -44,7 +44,7 @@ Uygulama sunucumuza ilk kez ihtiyaç duyduğunda (yapay zekâ yardımcısı, Bir
 
 Amaç: yapay zekâ kullanımını saymak, odalara katılmanı sağlamak ve Plus aboneliğini sana bağlamak.
 
-**İsteğe bağlı Apple ile giriş.** "Apple ile giriş yap"ı seçersen aynı anonim hesap Apple Kimliği'ne bağlanır; böylece yeni bir telefonda yeniden bulunabilir. Apple'dan ad ya da e-posta istemeyiz; Supabase yalnızca Apple'ın bu uygulamaya özel hesap tanımlayıcısını saklar. Görevlerin, notların ve Defter'in yine gönderilmez.
+**İsteğe bağlı Apple ile giriş (yalnızca iPhone).** "Apple ile giriş yap"ı seçersen aynı anonim hesap Apple Kimliği'ne bağlanır; böylece yeni bir telefonda yeniden bulunabilir. Apple'dan ad ya da e-posta istemeyiz; Supabase yalnızca Apple'ın bu uygulamaya özel hesap tanımlayıcısını saklar. Görevlerin, notların ve Defter'in yine gönderilmez.
 
 **Yedek dosyaları.** "Verilerimi dışa aktar" ve yedek hatırlatması telefonun paylaşım ekranını kullanır. Dosyanın nereye gideceğini (ör. iCloud Drive) sen seçersin; bize gelmez.
 
@@ -80,7 +80,7 @@ Oda hizmeti çalışmıyorsa uygulama odayı tek kişilik modda açar ve kimseyi
 
 ### 3.4 Besidely Plus (abonelik)
 
-Satın almaları Apple yürütür. Apple Kimliği'nde etkin bir Plus aboneliği olup olmadığını okumak için RevenueCat kullanırız. RevenueCat'e anonim kullanıcı kimliğin ve Apple satın alma verisi (ürün, tarihler, durum, ülke/para birimi) gider. Kart bilgilerin ya da Apple Kimliği e-postan bize gelmez.
+Satın almaları iPhone'da Apple, Android'de Google Play yürütür. Etkin bir Plus aboneliği olup olmadığını okumak için RevenueCat kullanırız. RevenueCat'e anonim kullanıcı kimliğin ve mağazanın satın alma verisi (ürün, tarihler, durum, ülke/para birimi) gider. Kart bilgilerin, Apple Kimliği ya da Google hesabı e-postan bize gelmez.
 
 Sunucumuz Plus durumunu RevenueCat'e sorar ve evet/hayır cevabını 10 dakika önbellekte tutar.
 
@@ -116,7 +116,8 @@ Bu iki hizmet şu an yayındaki sürümde bağlı değildir; bu nedenle hiçbir 
 | Supabase | anonim hesap, yapay zekâ isteklerinin iletilmesi ve sayaçlar, odalar (Realtime), bildirimler | AB bölgesi (Frankfurt, eu-central-1) |
 | Anthropic (Claude API) | görev adımlarını ve Pazar mektubunu yazmak | ABD |
 | RevenueCat | Plus aboneliğini kontrol etmek | ABD |
-| Apple | ödeme, abonelik, App Store | dünya geneli |
+| Apple | ödeme, abonelik, App Store (iPhone) | dünya geneli |
+| Google | ödeme, abonelik, Google Play (Android) | dünya geneli |
 | PostHog (AB bulutu) | anonim kullanım olayları (yalnızca rızanla, şu an bağlı değil) | AB (Almanya) |
 | Sentry | çökme raporları (yalnızca rızanla, şu an bağlı değil) | AB ya da ABD (bağlanırsa belirtilecek) |
 
@@ -136,7 +137,7 @@ Yapay zekâ yardımcısı veriyi ABD'deki Anthropic'e gönderir; RevenueCat (ve 
 - **Yapay zekâ metni:** bizde saklanmaz. Anthropic için 5. bölüme bak.
 - **Oda varlığı ve alkışlar:** yalnızca odadayken; saklanmaz.
 - **Bildirimler (rapor):** incelenene kadar, en fazla 12 ay; hesap silinince hem senin yaptığın hem senin hakkındaki bildirimler silinir.
-- **Apple ve RevenueCat'teki abonelik kayıtları:** faturalama, vergi ve yasal yükümlülükleri için gereken süre.
+- **Apple, Google ve RevenueCat'teki abonelik kayıtları:** faturalama, vergi ve yasal yükümlülükleri için gereken süre.
 - **Kullanım olayları ve çökme raporları:**.
 
 ## 8. Çocuklar
@@ -154,7 +155,7 @@ KVKK md. 11 kapsamında; verinin işlenip işlenmediğini öğrenme, bilgi talep
 - **Silme:** Ben → Gizlilik ve veri → "Verilerimi ve hesabımı sil" anonim hesabını ve sunucudaki verisini (sayaçlar, Plus önbelleği, bildirimler), ardından telefondaki her şeyi siler.
 - **Rızayı geri alma:** Ben → Gizlilik ve veri'de "Yapay zekâ yardımcısını kullan", "Pazar mektubunu yapay zekâ yazsın" veya "Anonim kullanım verisi paylaş" anahtarını kapat.
 - **Yapay zekânın ne gördüğü:** Ben → Gizlilik ve veri → "Nilo neyi görür?"
-- **Abonelik:** Apple Kimliği ayarlarından iptal et (Ayarlar → adın → Abonelikler). Hesabını silmek Apple aboneliğini iptal etmez.
+- **Abonelik:** iPhone'da Apple Kimliği ayarlarından (Ayarlar → adın → Abonelikler), Android'de Google Play'den (Ödemeler ve abonelikler → Abonelikler) iptal et. Hesabını silmek mağazadaki aboneliği iptal etmez.
 
 Diğer talepler için besidely.destek@gmail.com adresine yaz. En geç 30 gün içinde ücretsiz cevap veririz. Hesap anonim olduğu için verini bulabilmemiz adına sana birkaç soru sorabiliriz. Çoğu talebi (kopya, silme) uygulamada hemen kendin yapabilirsin.
 

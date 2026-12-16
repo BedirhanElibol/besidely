@@ -44,7 +44,7 @@ When the app first needs our server (AI helper, Together rooms, Plus check), it 
 
 Purpose: to let the AI helper count usage, let you join rooms, and link a Plus subscription to you.
 
-**Optional Sign in with Apple.** If you choose "Sign in with Apple", the same anonymous account is linked to your Apple identity, so it can be found again on a new phone. We ask Apple for no name and no email; Supabase stores only Apple's account identifier for this app. Your tasks, notes and journal are still not sent.
+**Optional Sign in with Apple (iPhone only).** If you choose "Sign in with Apple", the same anonymous account is linked to your Apple identity, so it can be found again on a new phone. We ask Apple for no name and no email; Supabase stores only Apple's account identifier for this app. Your tasks, notes and journal are still not sent.
 
 **Backup files.** "Export my data" and the backup reminder use your phone's share sheet. Where the file goes (for example iCloud Drive) is your choice; it does not go to us.
 
@@ -80,7 +80,7 @@ If the room service is not available, the app runs the room in solo mode and sho
 
 ### 3.4 Besidely Plus (subscriptions)
 
-Purchases are handled by Apple. We use RevenueCat to read whether your Apple ID has an active Plus subscription. RevenueCat receives your anonymous user ID and Apple purchase data (product, dates, status, country/currency). We do not receive your card details or your Apple ID email.
+Purchases are handled by Apple on iPhone and by Google Play on Android. We use RevenueCat to read whether you have an active Plus subscription. RevenueCat receives your anonymous user ID and the store's purchase data (product, dates, status, country/currency). We do not receive your card details or your Apple ID or Google account email.
 
 Our server asks RevenueCat whether you have Plus and caches the yes/no answer for 10 minutes.
 
@@ -116,7 +116,8 @@ Both are sent only with your consent (opt-in). They are off until you say yes, e
 | Supabase | anonymous account, AI request routing and usage counters, rooms (Realtime), abuse reports | EU region (Frankfurt, eu-central-1) |
 | Anthropic (Claude API) | writing the task steps and the Sunday letter | USA |
 | RevenueCat | checking Plus subscriptions | USA |
-| Apple | payments, subscriptions, App Store, push of local notifications | worldwide |
+| Apple | payments, subscriptions, App Store, push of local notifications (iPhone) | worldwide |
+| Google | payments, subscriptions, Google Play (Android) | worldwide |
 | PostHog (EU cloud) | anonymous usage events (only with consent; not connected now) | EU (Germany) |
 | Sentry | crash reports (only with consent; not connected now) | EU or USA (to be stated if connected) |
 
@@ -136,7 +137,7 @@ The AI helper sends data to Anthropic in the USA, and RevenueCat (and, if used, 
 - **AI text:** not stored by us. Anthropic: see section 5.
 - **Room presence and cheers:** only while you are in the room; not stored.
 - **Abuse reports:** until reviewed and at most 12 months; deleted with your account (both reports you made and reports about you).
-- **Subscription records at Apple and RevenueCat:** as long as they need them for billing, tax and legal duties.
+- **Subscription records at Apple, Google and RevenueCat:** as long as they need them for billing, tax and legal duties.
 - **Usage events and crash reports:**.
 
 ## 8. Children
@@ -154,7 +155,7 @@ Most of this you can do yourself, right away, in the app:
 - **Delete:** Me → Privacy and data → "Delete my data and account" deletes your anonymous account and its server data (usage counters, Plus cache, reports) and then everything on your phone.
 - **Withdraw consent:** turn off "Use AI helper", "Let AI write the Sunday letter", or "Share anonymous usage data" in Me → Privacy and data.
 - **See what the AI sees:** Me → Privacy and data → "What does Nilo see?"
-- **Subscriptions:** cancel in your Apple ID settings (Settings → your name → Subscriptions). Deleting your account does not cancel an Apple subscription.
+- **Subscriptions:** on iPhone, cancel in your Apple ID settings (Settings → your name → Subscriptions); on Android, in Google Play (Payments & subscriptions → Subscriptions). Deleting your account does not cancel a store subscription.
 
 For anything else, write to besidely.destek@gmail.com. We answer within 30 days at the latest. Because the account is anonymous, we may ask you a few questions so we can find your data. Most requests (copy, delete) you can do yourself in the app right away.
 
