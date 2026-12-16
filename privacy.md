@@ -40,7 +40,7 @@ You can export all of this as a file (Me → Privacy and data → "Export my dat
 
 ### 3.1 Anonymous account
 
-When the app first needs our server (AI helper, Together rooms, Plus check), it creates an anonymous account with Supabase. There is no email, password or phone number. The account is a random user ID and a session token, stored in your phone's secure storage (Keychain).
+When the app first needs our server (AI helper, Together rooms, Plus check), it creates an anonymous account with Supabase. There is no email, password or phone number. The account is a random user ID and a session token, stored in your phone's secure storage (Keychain on iPhone, Keystore on Android).
 
 Purpose: to let the AI helper count usage, let you join rooms, and link a Plus subscription to you.
 
