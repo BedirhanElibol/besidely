@@ -34,6 +34,8 @@ The following data is stored only on your device. We do not receive it and canno
 
 Reminders are local notifications scheduled on your phone. The Home Screen widget and Live Activity read data on your phone only.
 
+Voice input (optional, when you dictate a list): your iPhone turns speech into text on the device when it can; otherwise Apple's speech recognition service does it under Apple's privacy terms. The audio is not saved, and Besidely does not send it anywhere.
+
 You can export all of this as a file (Me → Privacy and data → "Export my data"), restore it from such a file, or delete it (see section 9). If you delete the app without exporting, this data is gone; we have no copy.
 
 ## 3. What we process, and why
@@ -138,7 +140,7 @@ The AI helper sends data to Anthropic in the USA, and RevenueCat (and, if used, 
 - **Room presence and cheers:** only while you are in the room; not stored.
 - **Abuse reports:** until reviewed and at most 12 months; deleted with your account (both reports you made and reports about you).
 - **Subscription records at Apple, Google and RevenueCat:** as long as they need them for billing, tax and legal duties.
-- **Usage events and crash reports:**.
+- **Usage events and crash reports:** not collected in this release; if they are turned on in a later release, kept at most 90 days.
 
 ## 8. Children
 

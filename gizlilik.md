@@ -34,6 +34,8 @@ Aşağıdaki veriler yalnızca cihazında saklanır. Bize gelmez, biz göremeyiz
 
 Hatırlatıcılar telefonunda kurulan yerel bildirimlerdir. Ana ekran widget'ı ve Canlı Etkinlik yalnızca telefondaki veriyi okur.
 
+Sesle yazma (isteğe bağlı, listeni sesle söylediğinde): iPhone'un konuşmayı mümkünse cihazın içinde yazıya çevirir; değilse bunu Apple'ın konuşma tanıma hizmeti Apple'ın gizlilik koşullarıyla yapar. Ses kaydı saklanmaz ve Besidely onu hiçbir yere göndermez.
+
 Bunların hepsini dosya olarak dışa aktarabilir (Ben → Gizlilik ve veri → "Verilerimi dışa aktar"), böyle bir dosyadan geri yükleyebilir veya silebilirsin (9. bölüm). Dışa aktarmadan uygulamayı silersen bu veriler gider; bizde kopyası yoktur.
 
 ## 3. Neyi, hangi amaçla işliyoruz
@@ -138,7 +140,7 @@ Yapay zekâ yardımcısı veriyi ABD'deki Anthropic'e gönderir; RevenueCat (ve 
 - **Oda varlığı ve alkışlar:** yalnızca odadayken; saklanmaz.
 - **Bildirimler (rapor):** incelenene kadar, en fazla 12 ay; hesap silinince hem senin yaptığın hem senin hakkındaki bildirimler silinir.
 - **Apple, Google ve RevenueCat'teki abonelik kayıtları:** faturalama, vergi ve yasal yükümlülükleri için gereken süre.
-- **Kullanım olayları ve çökme raporları:**.
+- **Kullanım olayları ve çökme raporları:** bu sürümde toplanmıyor; ileriki bir sürümde açılırsa en fazla 90 gün saklanır.
 
 ## 8. Çocuklar
 
