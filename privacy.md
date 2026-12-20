@@ -8,7 +8,7 @@ permalink: /privacy/
 
 # Besidely Privacy Policy
 
-Last updated: 15 December 2026
+Last updated: 20 December 2026
 
 Besidely is an app that helps you start tasks in small steps, park worries until later, and work alongside others in quiet rooms. Most of what you write in Besidely never leaves your phone. This policy explains the few things that do leave it, why, where they go, and how you control them.
 
@@ -56,6 +56,7 @@ The AI helper is off until you say yes ("Use AI helper"). The Sunday letter need
 
 - **Splitting a task into steps:** we send the text you ask Nilo to split (up to 1,500 characters), your energy level (1 to 5) and the app language.
 - **Sunday letter:** we send the titles of this week's wins (up to 20), up to 14 energy and worry levels, and the app language. Your name is not sent.
+- **Hard message helper:** we send the text of the message you find hard to answer (up to 1,500 characters) and the app language. Before sending, names, email addresses and numbers are hidden on your phone, and you see the exact text that goes out.
 
 Never sent: your name, any diagnosis (Besidely never asks), your parked worries, your evening notes and your check-in feeling words.
 
@@ -116,7 +117,7 @@ Both are sent only with your consent (opt-in). They are off until you say yes, e
 | Service | What for | Where |
 |---|---|---|
 | Supabase | anonymous account, AI request routing and usage counters, rooms (Realtime), abuse reports | EU region (Frankfurt, eu-central-1) |
-| Anthropic (Claude API) | writing the task steps and the Sunday letter | USA |
+| Anthropic (Claude API) | writing the task steps, the Sunday letter and hard-message drafts | USA |
 | RevenueCat | checking Plus subscriptions | USA |
 | Apple | payments, subscriptions, App Store, push of local notifications (iPhone) | worldwide |
 | Google | payments, subscriptions, Google Play (Android) | worldwide |

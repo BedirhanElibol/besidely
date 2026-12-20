@@ -8,7 +8,7 @@ permalink: /gizlilik/
 
 # Besidely Gizlilik Politikası ve KVKK Aydınlatma Metni
 
-Son güncelleme: 15 Aralık 2026
+Son güncelleme: 20 Aralık 2026
 
 Besidely; işlere küçük adımlarla başlamana, endişelerini sonraya park etmene ve sessiz odalarda başkalarıyla yan yana çalışmana yardım eden bir uygulamadır. Besidely'de yazdıklarının çoğu telefonundan hiç çıkmaz. Bu metin, telefondan çıkan birkaç şeyi, neden çıktığını, nereye gittiğini ve nasıl kontrol edeceğini anlatır.
 
@@ -56,6 +56,7 @@ Yapay zekâ yardımcısı sen "evet" diyene kadar kapalıdır ("Yapay zekâ yard
 
 - **Görevi adımlara bölme:** Nilo'dan bölmesini istediğin metin (en fazla 1.500 karakter), enerji düzeyin (1–5) ve uygulama dili gönderilir.
 - **Pazar mektubu:** bu haftaki kazanımlarının başlıkları (en fazla 20), en fazla 14 enerji ve endişe düzeyi ve uygulama dili gönderilir. Adın gönderilmez.
+- **Zor mesaj yardımcısı:** cevap yazmakta zorlandığın mesajın metni (en fazla 1.500 karakter) ve uygulama dili gönderilir. Göndermeden önce isimler, e-posta adresleri ve numaralar telefonda gizlenir ve giden hâlini ekranda görürsün.
 
 Hiç gönderilmeyenler: adın, herhangi bir tanı (Besidely tanı sormaz), park ettiğin endişeler, akşam notların ve check-in'deki duygu kelimeleri.
 
@@ -116,7 +117,7 @@ Bu iki hizmet şu an yayındaki sürümde bağlı değildir; bu nedenle hiçbir 
 | Hizmet | Ne için | Nerede |
 |---|---|---|
 | Supabase | anonim hesap, yapay zekâ isteklerinin iletilmesi ve sayaçlar, odalar (Realtime), bildirimler | AB bölgesi (Frankfurt, eu-central-1) |
-| Anthropic (Claude API) | görev adımlarını ve Pazar mektubunu yazmak | ABD |
+| Anthropic (Claude API) | görev adımlarını, Pazar mektubunu ve zor mesaj taslağını yazmak | ABD |
 | RevenueCat | Plus aboneliğini kontrol etmek | ABD |
 | Apple | ödeme, abonelik, App Store (iPhone) | dünya geneli |
 | Google | ödeme, abonelik, Google Play (Android) | dünya geneli |
