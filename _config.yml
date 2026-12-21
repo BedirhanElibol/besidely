@@ -1,3 +1,15 @@
 title: Besidely
-description: Besidely legal pages
+description: Bir sonraki küçük adım. The next small step.
 theme: jekyll-theme-minimal
+url: https://bedirhanelibol.github.io
+baseurl: /besidely
+lang: tr
+locale: tr_TR
+plugins:
+  - jekyll-seo-tag
+# Fill in when the app is live; pages show "coming soon" while empty.
+app_store_url: ""
+# Google Search Console: paste the HTML-tag verification code here.
+google_site_verification: ""
+twitter:
+  card: summary_large_image
