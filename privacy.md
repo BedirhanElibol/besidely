@@ -34,7 +34,7 @@ The following data is stored only on your device. We do not receive it and canno
 
 Reminders are local notifications scheduled on your phone. The Home Screen widget and Live Activity read data on your phone only.
 
-Voice input (optional, when you dictate a list): your iPhone turns speech into text on the device when it can; otherwise Apple's speech recognition service does it under Apple's privacy terms. The audio is not saved, and Besidely does not send it anywhere.
+Voice input (optional, when you dictate a list): your phone turns speech into text on the device when it can; otherwise the phone's speech recognition service does it (Apple on iPhone, Google on Android) under that company's privacy terms. The audio is not saved, and Besidely does not send it anywhere.
 
 You can export all of this as a file (Me → Privacy and data → "Export my data"), restore it from such a file, or delete it (see section 9). If you delete the app without exporting, this data is gone; we have no copy.
 

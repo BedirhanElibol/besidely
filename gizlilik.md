@@ -34,7 +34,7 @@ Aşağıdaki veriler yalnızca cihazında saklanır. Bize gelmez, biz göremeyiz
 
 Hatırlatıcılar telefonunda kurulan yerel bildirimlerdir. Ana ekran widget'ı ve Canlı Etkinlik yalnızca telefondaki veriyi okur.
 
-Sesle yazma (isteğe bağlı, listeni sesle söylediğinde): iPhone'un konuşmayı mümkünse cihazın içinde yazıya çevirir; değilse bunu Apple'ın konuşma tanıma hizmeti Apple'ın gizlilik koşullarıyla yapar. Ses kaydı saklanmaz ve Besidely onu hiçbir yere göndermez.
+Sesle yazma (isteğe bağlı, listeni sesle söylediğinde): telefonun konuşmayı mümkünse cihazın içinde yazıya çevirir; değilse bunu telefonun konuşma tanıma hizmeti (iPhone'da Apple, Android'de Google) o şirketin gizlilik koşullarıyla yapar. Ses kaydı saklanmaz ve Besidely onu hiçbir yere göndermez.
 
 Bunların hepsini dosya olarak dışa aktarabilir (Ben → Gizlilik ve veri → "Verilerimi dışa aktar"), böyle bir dosyadan geri yükleyebilir veya silebilirsin (9. bölüm). Dışa aktarmadan uygulamayı silersen bu veriler gider; bizde kopyası yoktur.
 
@@ -120,7 +120,7 @@ Bu iki hizmet şu an yayındaki sürümde bağlı değildir; bu nedenle hiçbir 
 | Anthropic (Claude API) | görev adımlarını, Pazar mektubunu ve zor mesaj taslağını yazmak | ABD |
 | RevenueCat | Plus aboneliğini kontrol etmek | ABD |
 | Apple | ödeme, abonelik, App Store (iPhone) | dünya geneli |
-| Google | ödeme, abonelik, Google Play (Android) | dünya geneli |
+| Google | ödeme, abonelik, Google Play, konuşma tanıma (Android) | dünya geneli |
 | PostHog (AB bulutu) | anonim kullanım olayları (yalnızca rızanla, şu an bağlı değil) | AB (Almanya) |
 | Sentry | çökme raporları (yalnızca rızanla, şu an bağlı değil) | AB ya da ABD (bağlanırsa belirtilecek) |
 
