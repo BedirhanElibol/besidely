@@ -1,4 +1,5 @@
 ---
+lang: en
 layout: default
 title: Besidely Privacy Policy
 permalink: /privacy/

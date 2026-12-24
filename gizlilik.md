@@ -1,4 +1,5 @@
 ---
+lang: tr
 layout: default
 title: Besidely Gizlilik Politikası
 permalink: /gizlilik/
