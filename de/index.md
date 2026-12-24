@@ -42,6 +42,8 @@ Keine Streaks. Keine Werbung. Keine Schuldgefühle.
 
 {% if site.app_store_url != "" %}[Im App Store laden]({{ site.app_store_url }}){% else %}**Bald im App Store.** Android folgt.{% endif %}
 
+**[Kostenloses Werkzeug: der 2-Minuten-Schritt]({{ '/de/2-minuten-schritt/' | relative_url }})**
+
 ## Häufige Fragen
 
 {% for f in page.faq %}

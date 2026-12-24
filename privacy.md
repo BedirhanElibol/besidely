@@ -126,7 +126,7 @@ Both are sent only with your consent (opt-in). They are off until you say yes, e
 
 Anthropic does not use data sent through its commercial API to train its models. Anthropic keeps API inputs and outputs for a limited time for safety and abuse monitoring and then deletes them.
 
-The processors' standard data processing terms apply.
+We share data only with providers that protect it to the same standard as this policy. The processors' standard data processing terms apply.
 
 ## 6. International transfers
 

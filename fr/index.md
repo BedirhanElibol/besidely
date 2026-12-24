@@ -42,6 +42,8 @@ Pas de séries. Pas de pub. Pas de culpabilité.
 
 {% if site.app_store_url != "" %}[Télécharger dans l'App Store]({{ site.app_store_url }}){% else %}**Bientôt sur l'App Store.** Android plus tard.{% endif %}
 
+**[Outil gratuit : l’étape de 2 minutes]({{ '/fr/etape-de-2-minutes/' | relative_url }})**
+
 ## Questions fréquentes
 
 {% for f in page.faq %}

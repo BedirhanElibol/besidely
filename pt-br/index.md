@@ -42,6 +42,8 @@ Sem sequências. Sem anúncios. Sem culpa.
 
 {% if site.app_store_url != "" %}[Baixar na App Store]({{ site.app_store_url }}){% else %}**Em breve na App Store.** Android depois.{% endif %}
 
+**[Ferramenta grátis: o passo de 2 minutos]({{ '/pt-br/passo-de-2-minutos/' | relative_url }})**
+
 ## Perguntas frequentes
 
 {% for f in page.faq %}

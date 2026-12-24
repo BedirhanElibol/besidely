@@ -42,6 +42,8 @@ Seri yok. Reklam yok. Suçluluk yok.
 
 {% if site.app_store_url != "" %}[App Store'dan indir]({{ site.app_store_url }}){% else %}**Yakında App Store'da.** Android sonra.{% endif %}
 
+**[Ücretsiz araç: 2 dakikalık adım]({{ '/2-dakikalik-adim/' | relative_url }})**
+
 ## Sık sorulanlar
 
 {% for f in page.faq %}

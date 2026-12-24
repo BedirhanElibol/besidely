@@ -42,6 +42,8 @@ Sin rachas. Sin anuncios. Sin culpa.
 
 {% if site.app_store_url != "" %}[Descargar en el App Store]({{ site.app_store_url }}){% else %}**Pronto en el App Store.** Android más adelante.{% endif %}
 
+**[Herramienta gratis: el paso de 2 minutos]({{ '/es/paso-de-2-minutos/' | relative_url }})**
+
 ## Preguntas frecuentes
 
 {% for f in page.faq %}

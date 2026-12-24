@@ -42,6 +42,8 @@ No streaks. No ads. No guilt.
 
 {% if site.app_store_url != "" %}[Download on the App Store]({{ site.app_store_url }}){% else %}**Coming soon to the App Store.** Android later.{% endif %}
 
+**[Free tool: the 2-minute step]({{ '/en/2-minute-step/' | relative_url }})**
+
 ## FAQ
 
 {% for f in page.faq %}

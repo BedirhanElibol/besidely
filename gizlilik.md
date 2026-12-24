@@ -126,7 +126,7 @@ Bu iki hizmet şu an yayındaki sürümde bağlı değildir; bu nedenle hiçbir 
 
 Anthropic, ticari API üzerinden gelen verileri modellerini eğitmek için kullanmaz. Güvenlik ve kötüye kullanım denetimi için API girdi ve çıktılarını sınırlı bir süre tutar, sonra siler.
 
-Hizmet sağlayıcılarla, onların standart veri işleme şartları geçerlidir.
+Verileri yalnızca bu politikayla aynı düzeyde koruyan hizmet sağlayıcılarla paylaşırız. Hizmet sağlayıcılarla, onların standart veri işleme şartları geçerlidir.
 
 ## 6. Yurt dışına aktarım
 
