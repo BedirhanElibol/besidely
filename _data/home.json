@@ -1,0 +1,506 @@
+{
+ "tr": {
+  "name": "Türkçe",
+  "code": "tr",
+  "key": "tr",
+  "home": "/",
+  "tool_url": "/2-dakikalik-adim/",
+  "privacy_url": "/gizlilik/",
+  "privacy": "Gizlilik Politikası",
+  "h1": "Başlayamadığın işi <mark>2 dakikaya</mark> indir",
+  "lead": "Yapılacaklar birikti, hiçbirine başlayamıyorsun, aklın da gece yarısı dönüp duruyor. Besidely önüne upuzun bir liste koymaz. Tek bir adım koyar, yanında durur.",
+  "who": "DEHB'li beyinler düşünülerek yapıldı. Tanı gerekmez.",
+  "soon": "Yakında App Store ve Google Play'de",
+  "try": "Bir adım dene",
+  "chapters": [
+   {
+    "t": "Kafandakini dök, küçük adım olsun",
+    "p": "Aklındaki her şeyi tek listeye dök, küçük adımlara bölünsün.",
+    "from": 0.0,
+    "to": 4.2
+   },
+   {
+    "t": "Sadece ilk adımı yap",
+    "p": "Bir iş ve süresi. Sayaç sessizce geri sayar, yarıda kalsa da sayılır.",
+    "from": 4.2,
+    "to": 10.33
+   },
+   {
+    "t": "Endişeni akşama bırak",
+    "p": "Endişeni yaz, akşam saatine kadar bırak.",
+    "from": 10.33,
+    "to": 14.0
+   },
+   {
+    "t": "Yaptığın her küçük şey sayılır",
+    "p": "Yaptığın her küçük iş Defter'e yazılır.",
+    "from": 14.0,
+    "to": 16.67
+   }
+  ],
+  "pause": "Videoyu durdur",
+  "play": "Videoyu oynat",
+  "video_label": "Uygulamanın kısa tanıtımı",
+  "tool_h": "Şimdi dene: tek iş, 2 dakika",
+  "tool_p": "İşi yaz, türünü seç, sadece ilk küçük adımı yap. Yazdığın bu sayfadan çıkmaz.",
+  "more_h": "Olmayan günler için de yer var",
+  "more": [
+   {
+    "t": "Küçült",
+    "p": "Takıldığın işi 2 dakikalık adımlara böler."
+   },
+   {
+    "t": "Bugün değil",
+    "p": "Olmuyorsa ertele. Adım seni suçlamadan yarına kayar."
+   },
+   {
+    "t": "Akşam kapanışı",
+    "p": "Günü 2–3 dakikada kapat, kalanı yarına bırak."
+   },
+   {
+    "t": "Nilo, istersen",
+    "p": "Yapay zekâ yardımcısı sen açana kadar kapalı."
+   }
+  ],
+  "gallery_h": "Uygulamanın içinden",
+  "shots": [
+   "Başlayamadığın işi 2 dakikaya indir",
+   "Kafandakini dök, küçük adım olsun",
+   "Endişeni akşama bırak",
+   "Zor işler, hazır adımlar",
+   "Bunaldın mı? 1 dakika nefes",
+   "Yaptığın her küçük şey sayılır",
+   "Günü 3 dakikada kapat"
+  ],
+  "no": [
+   "Seri yok.",
+   "Reklam yok.",
+   "Suçluluk yok."
+  ],
+  "faq_h": "Sık sorulanlar",
+  "disclaimer": "Besidely bir sağlık hizmeti değildir; tanı koymaz, tedavi etmez. Kriz anında 112'yi ara.",
+  "terms": "Kullanım Şartları (Apple Standart EULA)",
+  "contact": "İletişim",
+  "lang": "Dil"
+ },
+ "en": {
+  "name": "English",
+  "code": "en",
+  "key": "en",
+  "home": "/en/",
+  "tool_url": "/en/2-minute-step/",
+  "privacy_url": "/privacy/",
+  "privacy": "Privacy Policy",
+  "h1": "Can't start? Make it <mark>2 minutes</mark>",
+  "lead": "The to-dos piled up, you can't start any of them, and your mind keeps spinning at night. Besidely doesn't hand you a longer list. It puts one step in front of you and stays beside you.",
+  "who": "Built with ADHD brains in mind. No diagnosis needed.",
+  "soon": "Coming soon to the App Store and Google Play",
+  "try": "Try one step",
+  "chapters": [
+   {
+    "t": "Empty your head into small steps",
+    "p": "Dump everything into one list and see it split into small steps.",
+    "from": 0.0,
+    "to": 4.2
+   },
+   {
+    "t": "Do only the first step",
+    "p": "One task and its time. The timer counts down quietly, and a stopped dial still counts.",
+    "from": 4.2,
+    "to": 10.33
+   },
+   {
+    "t": "Park the worry until evening",
+    "p": "Write the worry down and leave it until evening.",
+    "from": 10.33,
+    "to": 13.8
+   },
+   {
+    "t": "Every small thing you did counts",
+    "p": "Every small thing you do goes in the Journal.",
+    "from": 13.8,
+    "to": 16.47
+   }
+  ],
+  "pause": "Pause video",
+  "play": "Play video",
+  "video_label": "A short look at the app",
+  "tool_h": "Try it now: one task, 2 minutes",
+  "tool_p": "Write the task, pick its kind, do only the first small step. What you type stays on this page.",
+  "more_h": "Room for the days it isn't happening",
+  "more": [
+   {
+    "t": "Shrink",
+    "p": "Splits a stuck task into 2-minute steps."
+   },
+   {
+    "t": "Not today",
+    "p": "If it isn't happening, move it. The step comes back tomorrow, no shame."
+   },
+   {
+    "t": "Evening close",
+    "p": "Close the day in 2–3 minutes and leave the rest for tomorrow."
+   },
+   {
+    "t": "Nilo, if you want",
+    "p": "The AI companion stays off until you turn it on."
+   }
+  ],
+  "gallery_h": "Inside the app",
+  "shots": [
+   "Can't start? Make it 2 minutes",
+   "Empty your head into small steps",
+   "Park the worry until evening",
+   "Dreaded chores, broken down",
+   "Too much? Breathe for one minute",
+   "Every small thing you did counts",
+   "Close the day in 3 minutes"
+  ],
+  "no": [
+   "No streaks.",
+   "No ads.",
+   "No guilt."
+  ],
+  "faq_h": "FAQ",
+  "disclaimer": "Besidely is not a health service and does not diagnose or treat anything. In a crisis, call your local emergency number.",
+  "terms": "Terms of Use (Apple Standard EULA)",
+  "contact": "Contact",
+  "lang": "Language"
+ },
+ "de": {
+  "name": "Deutsch",
+  "code": "de",
+  "key": "de",
+  "home": "/de/",
+  "tool_url": "/de/2-minuten-schritt/",
+  "privacy_url": "/privacy/",
+  "privacy": "Datenschutz (Englisch)",
+  "h1": "Kein Anfang? Mach <mark>2 Minuten</mark> daraus",
+  "lead": "Die To-dos stapeln sich, du kommst bei keinem in die Gänge, und nachts kreisen die Gedanken. Besidely gibt dir keine noch längere Liste. Es legt dir einen Schritt hin und bleibt neben dir.",
+  "who": "Mit Blick auf ADHS gebaut. Keine Diagnose nötig.",
+  "soon": "Bald im App Store und bei Google Play",
+  "try": "Einen Schritt probieren",
+  "chapters": [
+   {
+    "t": "Kopf leeren, kleine Schritte sehen",
+    "p": "Alles aus dem Kopf in eine Liste, aufgeteilt in kleine Schritte.",
+    "from": 0.0,
+    "to": 4.53
+   },
+   {
+    "t": "Mach nur den ersten Schritt",
+    "p": "Eine Aufgabe und ihre Zeit. Der Timer läuft leise, und auch angehalten zählt es.",
+    "from": 4.53,
+    "to": 10.67
+   },
+   {
+    "t": "Park die Sorge bis zum Abend",
+    "p": "Schreib die Sorge auf und lass sie bis zum Abend liegen.",
+    "from": 10.67,
+    "to": 14.67
+   },
+   {
+    "t": "Jede Kleinigkeit zählt",
+    "p": "Jeder kleine Schritt landet im Tagebuch.",
+    "from": 14.67,
+    "to": 17.33
+   }
+  ],
+  "pause": "Video anhalten",
+  "play": "Video abspielen",
+  "video_label": "Ein kurzer Blick in die App",
+  "tool_h": "Jetzt probieren: eine Aufgabe, 2 Minuten",
+  "tool_p": "Schreib die Aufgabe auf, wähl die Art und mach nur den ersten kleinen Schritt. Was du tippst, bleibt auf dieser Seite.",
+  "more_h": "Platz für Tage, an denen es nicht klappt",
+  "more": [
+   {
+    "t": "Verkleinern",
+    "p": "Teilt eine festgefahrene Aufgabe in 2-Minuten-Schritte."
+   },
+   {
+    "t": "Heute nicht",
+    "p": "Klappt es nicht, verschieb es. Der Schritt kommt morgen wieder, ohne Vorwurf."
+   },
+   {
+    "t": "Tagesabschluss",
+    "p": "Schließ den Tag in 2–3 Minuten ab und lass den Rest für morgen."
+   },
+   {
+    "t": "Nilo, wenn du willst",
+    "p": "Der KI-Begleiter bleibt aus, bis du ihn einschaltest."
+   }
+  ],
+  "gallery_h": "Ein Blick in die App",
+  "shots": [
+   "Kein Anfang? Mach 2 Minuten daraus",
+   "Kopf leeren, kleine Schritte sehen",
+   "Park die Sorge bis zum Abend",
+   "Lästiges? Die Schritte sind fertig",
+   "Zu viel? Atme eine Minute",
+   "Jede Kleinigkeit zählt",
+   "Schließ den Tag in 3 Minuten ab"
+  ],
+  "no": [
+   "Keine Streaks.",
+   "Keine Werbung.",
+   "Keine Schuldgefühle."
+  ],
+  "faq_h": "Häufige Fragen",
+  "disclaimer": "Besidely ist kein Gesundheitsdienst, stellt keine Diagnosen und behandelt nichts. In einer Krise ruf den Notruf deines Landes an.",
+  "terms": "Nutzungsbedingungen (Apple Standard-EULA)",
+  "contact": "Kontakt",
+  "lang": "Sprache"
+ },
+ "es": {
+  "name": "Español",
+  "code": "es",
+  "key": "es",
+  "home": "/es/",
+  "tool_url": "/es/paso-de-2-minutos/",
+  "privacy_url": "/privacy/",
+  "privacy": "Política de privacidad (inglés)",
+  "h1": "¿No arrancas? Hazlo en <mark>2 minutos</mark>",
+  "lead": "Las tareas se acumulan, no logras empezar ninguna y por la noche la cabeza no para. Besidely no te da una lista más larga. Te pone un solo paso delante y se queda a tu lado.",
+  "who": "Pensada para cerebros con TDAH. No hace falta diagnóstico.",
+  "soon": "Pronto en el App Store y Google Play",
+  "try": "Prueba un paso",
+  "chapters": [
+   {
+    "t": "Vacía la cabeza en pasos pequeños",
+    "p": "Vuelca todo en una lista y míralo dividido en pasos pequeños.",
+    "from": 0.0,
+    "to": 4.6
+   },
+   {
+    "t": "Haz solo el primer paso",
+    "p": "Una tarea y su tiempo. El temporizador cuenta en silencio, y aunque lo pares, cuenta.",
+    "from": 4.6,
+    "to": 10.73
+   },
+   {
+    "t": "Preocupación, para la noche",
+    "p": "Escribe la preocupación y déjala hasta la noche.",
+    "from": 10.73,
+    "to": 14.47
+   },
+   {
+    "t": "Cada cosa pequeña cuenta",
+    "p": "Cada pequeño paso queda en el Diario.",
+    "from": 14.47,
+    "to": 17.13
+   }
+  ],
+  "pause": "Pausar el vídeo",
+  "play": "Reproducir el vídeo",
+  "video_label": "Un vistazo rápido a la app",
+  "tool_h": "Pruébalo ahora: una tarea, 2 minutos",
+  "tool_p": "Escribe la tarea, elige el tipo y haz solo el primer paso pequeño. Lo que escribes no sale de esta página.",
+  "more_h": "También hay sitio para los días que no salen",
+  "more": [
+   {
+    "t": "Reducir",
+    "p": "Divide una tarea atascada en pasos de 2 minutos."
+   },
+   {
+    "t": "Hoy no",
+    "p": "Si no sale, muévela. El paso vuelve mañana, sin culpa."
+   },
+   {
+    "t": "Cierre del día",
+    "p": "Cierra el día en 2–3 minutos y deja el resto para mañana."
+   },
+   {
+    "t": "Nilo, si quieres",
+    "p": "El compañero con IA está apagado hasta que lo activas."
+   }
+  ],
+  "gallery_h": "La app por dentro",
+  "shots": [
+   "¿No arrancas? Hazlo en 2 minutos",
+   "Vacía la cabeza en pasos pequeños",
+   "Preocupación, para la noche",
+   "Trámites difíciles, paso a paso",
+   "¿Demasiado? Respira un minuto",
+   "Cada cosa pequeña cuenta",
+   "Cierra el día en 3 minutos"
+  ],
+  "no": [
+   "Sin rachas.",
+   "Sin anuncios.",
+   "Sin culpa."
+  ],
+  "faq_h": "Preguntas frecuentes",
+  "disclaimer": "Besidely no es un servicio de salud y no diagnostica ni trata nada. En una crisis, llama al número de emergencias de tu país.",
+  "terms": "Términos de uso (EULA estándar de Apple)",
+  "contact": "Contacto",
+  "lang": "Idioma"
+ },
+ "fr": {
+  "name": "Français",
+  "code": "fr",
+  "key": "fr",
+  "home": "/fr/",
+  "tool_url": "/fr/etape-de-2-minutes/",
+  "privacy_url": "/privacy/",
+  "privacy": "Politique de confidentialité (anglais)",
+  "h1": "Bloqué ? <mark>2 minutes</mark> suffisent",
+  "lead": "Les tâches s'accumulent, tu n'arrives à en commencer aucune et le soir, la tête tourne en boucle. Besidely ne te donne pas une liste plus longue. Elle pose un seul pas devant toi et reste à côté.",
+  "who": "Pensée pour les cerveaux TDAH. Pas besoin de diagnostic.",
+  "soon": "Bientôt sur l'App Store et Google Play",
+  "try": "Essayer un pas",
+  "chapters": [
+   {
+    "t": "Vide ta tête en petites étapes",
+    "p": "Tout dans une seule liste, découpé en petites étapes.",
+    "from": 0.0,
+    "to": 4.6
+   },
+   {
+    "t": "Fais juste la première étape",
+    "p": "Une tâche et sa durée. Le minuteur tourne en silence, et même arrêté, ça compte.",
+    "from": 4.6,
+    "to": 10.73
+   },
+   {
+    "t": "Laisse le souci pour ce soir",
+    "p": "Écris l'inquiétude et laisse-la jusqu'au soir.",
+    "from": 10.73,
+    "to": 14.4
+   },
+   {
+    "t": "Chaque petite chose compte",
+    "p": "Chaque petit pas va dans le Journal.",
+    "from": 14.4,
+    "to": 17.07
+   }
+  ],
+  "pause": "Mettre la vidéo en pause",
+  "play": "Lire la vidéo",
+  "video_label": "Un aperçu rapide de l'app",
+  "tool_h": "Essaie maintenant : une tâche, 2 minutes",
+  "tool_p": "Écris la tâche, choisis son type et fais juste le premier petit pas. Ce que tu écris ne quitte pas cette page.",
+  "more_h": "De la place pour les jours où ça ne vient pas",
+  "more": [
+   {
+    "t": "Réduire",
+    "p": "Découpe une tâche bloquée en pas de 2 minutes."
+   },
+   {
+    "t": "Pas aujourd'hui",
+    "p": "Si ça ne vient pas, décale. Le pas revient demain, sans reproche."
+   },
+   {
+    "t": "Clôture du soir",
+    "p": "Ferme la journée en 2–3 minutes et laisse le reste pour demain."
+   },
+   {
+    "t": "Nilo, si tu veux",
+    "p": "Le compagnon IA reste désactivé tant que tu ne l'actives pas."
+   }
+  ],
+  "gallery_h": "Dans l'app",
+  "shots": [
+   "Bloqué ? 2 minutes suffisent",
+   "Vide ta tête en petites étapes",
+   "Laisse le souci pour ce soir",
+   "La paperasse, étape par étape",
+   "C’est trop ? Respire une minute",
+   "Chaque petite chose compte",
+   "Clos la journée en 3 minutes"
+  ],
+  "no": [
+   "Pas de séries.",
+   "Pas de pub.",
+   "Pas de culpabilité."
+  ],
+  "faq_h": "Questions fréquentes",
+  "disclaimer": "Besidely n'est pas un service de santé, ne pose pas de diagnostic et ne soigne rien. En cas de crise, appelle le numéro d'urgence de ton pays.",
+  "terms": "Conditions d'utilisation (EULA standard d'Apple)",
+  "contact": "Contact",
+  "lang": "Langue"
+ },
+ "pt-br": {
+  "name": "Português",
+  "code": "pt-BR",
+  "key": "pt-br",
+  "home": "/pt-br/",
+  "tool_url": "/pt-br/passo-de-2-minutos/",
+  "privacy_url": "/privacy/",
+  "privacy": "Política de privacidade (inglês)",
+  "h1": "Não começa? Faça em <mark>2 minutos</mark>",
+  "lead": "As tarefas se acumularam, você não consegue começar nenhuma e à noite a cabeça não desliga. O Besidely não te entrega uma lista maior. Ele coloca um passo só na sua frente e fica do seu lado.",
+  "who": "Pensado para cérebros com TDAH. Não precisa de diagnóstico.",
+  "soon": "Em breve na App Store e no Google Play",
+  "try": "Testar um passo",
+  "chapters": [
+   {
+    "t": "Mente cheia? Passos pequenos",
+    "p": "Despeje tudo numa lista e veja virar passos pequenos.",
+    "from": 0.0,
+    "to": 4.13
+   },
+   {
+    "t": "Faça só o primeiro passo",
+    "p": "Uma tarefa e o tempo dela. O timer conta em silêncio, e mesmo parado, conta.",
+    "from": 4.13,
+    "to": 10.27
+   },
+   {
+    "t": "Preocupação só à noite",
+    "p": "Escreva a preocupação e deixe para a noite.",
+    "from": 10.27,
+    "to": 13.6
+   },
+   {
+    "t": "Cada coisa pequena conta",
+    "p": "Cada passo pequeno vai para o Diário.",
+    "from": 13.6,
+    "to": 16.27
+   }
+  ],
+  "pause": "Pausar o vídeo",
+  "play": "Reproduzir o vídeo",
+  "video_label": "Uma olhada rápida no app",
+  "tool_h": "Teste agora: uma tarefa, 2 minutos",
+  "tool_p": "Escreva a tarefa, escolha o tipo e faça só o primeiro passo pequeno. O que você digita não sai desta página.",
+  "more_h": "Tem lugar para os dias que não rolam",
+  "more": [
+   {
+    "t": "Diminuir",
+    "p": "Divide uma tarefa travada em passos de 2 minutos."
+   },
+   {
+    "t": "Hoje não",
+    "p": "Se não rolar, adie. O passo volta amanhã, sem culpa."
+   },
+   {
+    "t": "Fechamento do dia",
+    "p": "Feche o dia em 2–3 minutos e deixe o resto para amanhã."
+   },
+   {
+    "t": "Nilo, se você quiser",
+    "p": "O companheiro com IA fica desligado até você ligar."
+   }
+  ],
+  "gallery_h": "Por dentro do app",
+  "shots": [
+   "Não começa? Faça em 2 minutos",
+   "Mente cheia? Passos pequenos",
+   "Preocupação só à noite",
+   "Burocracia chata, passo a passo",
+   "É demais? Respire um minuto",
+   "Cada coisa pequena conta",
+   "Feche o dia em 3 minutos"
+  ],
+  "no": [
+   "Sem sequências.",
+   "Sem anúncios.",
+   "Sem culpa."
+  ],
+  "faq_h": "Perguntas frequentes",
+  "disclaimer": "O Besidely não é um serviço de saúde, não faz diagnóstico e não trata nada. Em uma crise, ligue para o número de emergência do seu país.",
+  "terms": "Termos de uso (EULA padrão da Apple)",
+  "contact": "Contato",
+  "lang": "Idioma"
+ }
+}

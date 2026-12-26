@@ -25,6 +25,6 @@ tool:
 
 İşi yaz, türünü seç. Sadece ilk küçük adımı yap. Yazdığın bu sayfadan çıkmaz.
 
-{% include step-tool.html %}
+<div id="tool"></div>
 
 [Bunu her gün yapan uygulama: Besidely]({{ '/' | relative_url }})

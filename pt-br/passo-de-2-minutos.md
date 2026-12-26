@@ -25,6 +25,6 @@ tool:
 
 Escreva a tarefa e escolha o tipo. Faça só o primeiro passo pequeno. O que você escreve não sai desta página.
 
-{% include step-tool.html %}
+<div id="tool"></div>
 
 [O app que faz isso todo dia: Besidely]({{ '/pt-br/' | relative_url }})

@@ -9,6 +9,7 @@ plugins:
   - jekyll-seo-tag
 # Fill in when the app is live; pages show "coming soon" while empty.
 app_store_url: ""
+play_store_url: ""
 # Google Search Console: paste the HTML-tag verification code here.
 google_site_verification: ""
 twitter:

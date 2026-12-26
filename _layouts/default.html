@@ -1,27 +1,14 @@
-{%- comment -%} Theme layout (pages-themes/minimal v0.2.0) without the GitHub link and footer; the language comes from each page. {%- endcomment -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang }}">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-{% seo %}
-    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
-    {% include head-custom.html %}
-  </head>
-  <body>
-    <div class="wrapper">
-      <header>
-        <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
-        <p>{{ site.description }}</p>
-      </header>
-      <section>
-
-      {{ content }}
-
-      </section>
-    </div>
-    <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
-  </body>
+<head>
+{% include head.html %}
+</head>
+<body class="doc{% if page.tool %} doc-tool{% endif %}">
+{% include nav.html %}
+<main class="prose">
+{%- comment -%} The tool is added after Markdown runs: Markdown would lowercase SVG attributes. {%- endcomment -%}
+{%- if page.tool %}{% capture t %}{% include step-tool.html %}{% endcapture %}{{ content | replace: '<div id="tool"></div>', t }}{% else %}{{ content }}{% endif %}
+</main>
+{% include footer.html %}
+</body>
 </html>

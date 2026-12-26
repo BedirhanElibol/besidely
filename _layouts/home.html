@@ -1,0 +1,106 @@
+{%- assign k = page.lang | downcase -%}{%- assign h = site.data.home[k] -%}
+{%- assign toolpage = site.pages | where: "permalink", h.tool_url | first -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+{% include head.html %}
+<meta name="theme-color" content="#FFD35C">
+</head>
+<body>
+<div class="hero">
+{% include nav.html %}
+<main class="hero-grid wrap">
+  <div class="hero-text">
+    <h1>{{ h.h1 }}</h1>
+    <p class="lead">{{ h.lead }}</p>
+    <p class="who">{{ h.who }}</p>
+    <div class="cta">
+      {%- if site.app_store_url != "" %}<a class="btn" href="{{ site.app_store_url }}">App Store</a>{% endif %}
+      {%- if site.play_store_url != "" %}<a class="btn" href="{{ site.play_store_url }}">Google Play</a>{% endif %}
+      {%- if site.app_store_url == "" and site.play_store_url == "" %}
+      <a class="btn" href="#dene">{{ h.try }}</a>
+      <span class="soon">{{ h.soon }}</span>{% endif %}
+    </div>
+  </div>
+  <div class="phone-col">
+    <div class="phone">
+      <video id="v" muted loop playsinline preload="metadata" width="640" height="1386" poster="{{ '/assets/video/besidely-' | append: k | append: '.webp' | relative_url }}" aria-label="{{ h.video_label }}">
+        <source src="{{ '/assets/video/besidely-' | append: k | append: '.mp4' | relative_url }}" type="video/mp4">
+      </video>
+    </div>
+    <button id="v-btn" class="v-btn" type="button" data-play="{{ h.play | escape }}" data-pause="{{ h.pause | escape }}" aria-label="{{ h.play | escape }}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path class="i-play" d="M8 5l12 7-12 7z"/><path class="i-pause" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
+  </div>
+  <ul class="chapters">
+    {%- for c in h.chapters %}
+    <li><button type="button" data-from="{{ c.from }}" data-to="{{ c.to }}"><strong>{{ c.t }}</strong><span>{{ c.p }}</span></button></li>
+    {%- endfor %}
+  </ul>
+</main>
+</div>
+
+<section class="dark" id="dene">
+  <div class="wrap">
+    <h2>{{ h.tool_h }}</h2>
+    <p class="sub">{{ h.tool_p }}</p>
+    {% include step-tool.html tool=toolpage.tool %}
+  </div>
+</section>
+
+<section class="cream">
+  <div class="wrap">
+    <h2>{{ h.more_h }}</h2>
+    <dl class="more">
+      {%- for m in h.more %}
+      <div><dt>{{ m.t }}</dt><dd>{{ m.p }}</dd></div>
+      {%- endfor %}
+    </dl>
+    <h2 id="galeri">{{ h.gallery_h }}</h2>
+  </div>
+  <div class="shots" role="group" aria-labelledby="galeri" tabindex="0">
+    {%- for s in h.shots %}
+    <img src="{{ '/assets/ekran/' | append: k | append: '-0' | append: forloop.index | append: '.webp' | relative_url }}" width="540" height="960" loading="lazy" alt="{{ s | escape }}">
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="dark no">
+  <div class="wrap no-grid">
+    <p>{% for n in h.no %}<span>{{ n }}</span> {% endfor %}</p>
+    <svg class="is-happy" viewBox="105 120 130 110" aria-hidden="true">{% include nilo.html %}</svg>
+  </div>
+</section>
+
+<section class="cream">
+  <div class="wrap faq">
+    <h2>{{ h.faq_h }}</h2>
+    <div>
+    {%- for f in page.faq %}
+      <details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+    {%- endfor %}
+    </div>
+  </div>
+</section>
+{% include footer.html %}
+<script>
+(function () {
+  var v = document.getElementById('v'), b = document.getElementById('v-btn');
+  var ch = [].slice.call(document.querySelectorAll('.chapters button'));
+  function label() { b.classList.toggle('on', !v.paused); b.setAttribute('aria-label', v.paused ? b.dataset.play : b.dataset.pause); }
+  function mark() {
+    ch.forEach(function (c) {
+      var a = +c.dataset.from, z = +c.dataset.to, on = v.currentTime >= a && v.currentTime < z;
+      c.classList.toggle('on', on);
+      c.style.setProperty('--p', on ? (v.currentTime - a) / (z - a) : 0);
+    });
+  }
+  function play() { var p = v.play(); if (p) p.catch(function () {}); }
+  v.addEventListener('play', label); v.addEventListener('pause', label); v.addEventListener('timeupdate', mark);
+  b.addEventListener('click', function () { userPaused = !v.paused; v.paused ? play() : v.pause(); });
+  ch.forEach(function (c) { c.addEventListener('click', function () { userPaused = false; v.currentTime = +c.dataset.from + 0.05; play(); mark(); }); });
+  // Plays only while visible, never by itself for people who asked for less motion.
+  var userPaused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  new IntersectionObserver(function (e) { if (!e[0].isIntersecting) v.pause(); else if (!userPaused) play(); }, { threshold: 0.2 }).observe(v);
+})();
+</script>
+</body>
+</html>

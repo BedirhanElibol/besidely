@@ -1,0 +1,11 @@
+{%- assign k = page.lang | default: site.lang | downcase -%}{%- assign h = site.data.home[k] -%}
+<footer class="foot">
+  <div class="wrap">
+    <p>{{ h.disclaimer }}</p>
+    <ul>
+      <li><a href="{{ h.privacy_url | relative_url }}">{{ h.privacy }}</a></li>
+      <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">{{ h.terms }}</a></li>
+      <li>{{ h.contact }}: <a href="mailto:besidely.destek@gmail.com">besidely.destek@gmail.com</a></li>
+    </ul>
+  </div>
+</footer>

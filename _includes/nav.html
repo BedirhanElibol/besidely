@@ -1,0 +1,10 @@
+{%- assign k = page.lang | default: site.lang | downcase -%}{%- assign h = site.data.home[k] -%}
+<header class="nav">
+  <a class="brand" href="{{ h.home | relative_url }}"><img src="{{ '/assets/icon-64.png' | relative_url }}" width="36" height="36" alt="">Besidely</a>
+  {%- if page.layout == "home" %}
+  <details class="langs">
+    <summary><span class="sr">{{ h.lang }}: </span>{{ h.name }}</summary>
+    <ul>{% for x in site.data.home %}{% assign o = x[1] %}<li><a href="{{ o.home | relative_url }}" lang="{{ o.code }}" hreflang="{{ o.code }}"{% if o.key == k %} aria-current="page"{% endif %}>{{ o.name }}</a></li>{% endfor %}</ul>
+  </details>
+  {%- endif %}
+</header>

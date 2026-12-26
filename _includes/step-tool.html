@@ -1,36 +1,62 @@
-<form id="st-form">
-  <label for="st-task"><strong>{{ page.tool.task }}</strong></label><br>
-  <input id="st-task" maxlength="120" autocomplete="off" placeholder="{{ page.tool.ph }}" style="width:100%;box-sizing:border-box;font-size:18px;padding:12px;margin:8px 0">
-  <select id="st-kind" aria-label="{{ page.tool.task }}" style="width:100%;font-size:18px;padding:12px;margin:0 0 8px">
-    {%- for x in page.tool.kinds %}<option value="{{ x.s | escape }}">{{ x.k }}</option>{% endfor -%}
-  </select>
-  <button style="font-size:18px;padding:12px 20px">{{ page.tool.go }}</button>
-</form>
-<div id="st-out" hidden aria-live="polite">
-  <p id="st-name" style="margin-top:20px"></p>
-  <p id="st-step" style="font-size:22px;line-height:1.4"></p>
-  <p id="st-time" role="timer" aria-live="off" style="font-size:48px;line-height:1.2;margin:8px 0">2:00</p>
-  <button id="st-btn" type="button" style="font-size:18px;padding:12px 20px">{{ page.tool.start }}</button>
-  <p id="st-done" hidden><strong>{{ page.tool.done }}</strong></p>
+{%- assign tool = include.tool | default: page.tool -%}
+<div class="tool" id="st-root">
+  <div class="tool-side">
+    <form id="st-form">
+      <label for="st-task">{{ tool.task }}</label>
+      <input id="st-task" maxlength="120" autocomplete="off" placeholder="{{ tool.ph | escape }}">
+      <fieldset>
+        <legend class="sr">{{ tool.task }}</legend>
+        {%- for x in tool.kinds %}
+        <label class="kind"><input type="radio" name="kind" value="{{ x.s | escape }}"{% if forloop.first %} checked{% endif %}><span>{{ x.k }}</span></label>
+        {%- endfor %}
+      </fieldset>
+      <button class="btn">{{ tool.go }}</button>
+    </form>
+    <div id="st-out" hidden aria-live="polite">
+      <p id="st-name"></p>
+      <p id="st-step"></p>
+      <button class="btn" id="st-btn" type="button">{{ tool.start }}</button>
+      <p id="st-done" hidden>{{ tool.done }}</p>
+    </div>
+  </div>
+  <svg class="dial" viewBox="0 0 340 340" aria-hidden="true" fill="none">
+    <circle cx="170" cy="170" r="156" stroke="#3A3D38" stroke-width="1.5"/>
+    <circle cx="170" cy="170" r="145" stroke="#61645E" stroke-width="8" stroke-dasharray="1.2 13.98" transform="rotate(-90 170 170)"/>
+    <circle cx="170" cy="170" r="143" stroke="#A39F94" stroke-width="12" stroke-dasharray="1.6 73.27" transform="rotate(-90.4 170 170)"/>
+    <circle cx="170" cy="170" r="108" stroke="#262925"/>
+    <circle id="st-arc" cx="170" cy="170" r="126" pathLength="1" stroke="#FFD35C" stroke-width="4" stroke-linecap="round" stroke-dasharray="0 2" transform="rotate(-90 170 170)"/>
+    <path id="st-hand" d="M170 146L170 50M164 60L170 46L176 60" stroke="#FFD35C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    {% include nilo.html %}
+    <text id="st-time" x="170" y="258" text-anchor="middle">2:00</text>
+  </svg>
 </div>
 <script>
 // Runs only in this page: nothing typed here is sent or saved.
 (function () {
   var $ = function (id) { return document.getElementById('st-' + id); };
-  var START = {{ page.tool.start | jsonify }}, STOP = {{ page.tool.stop | jsonify }}, end = 0, timer = null;
-  function show(s) { $('time').textContent = Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+  var START = {{ tool.start | jsonify }}, STOP = {{ tool.stop | jsonify }}, end = 0, timer = null;
+  function show(s) {
+    $('time').textContent = Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2);
+    var p = 1 - s / 120;
+    $('arc').setAttribute('stroke-dasharray', p ? p + ' 2' : '0 2');
+    $('arc').style.opacity = p ? 1 : 0;
+    $('hand').setAttribute('transform', 'rotate(' + p * 360 + ' 170 170)');
+  }
   function halt() { clearInterval(timer); timer = null; $('btn').textContent = START; }
+  function happy(on) { $('done').hidden = !on; $('root').classList.toggle('is-happy', on); }
   $('form').addEventListener('submit', function (e) {
-    e.preventDefault(); halt(); show(120); $('done').hidden = true;
-    $('name').textContent = $('task').value.trim(); $('step').textContent = $('kind').value; $('out').hidden = false;
+    e.preventDefault(); halt(); show(120); happy(false);
+    $('name').textContent = $('task').value.trim();
+    $('step').textContent = document.querySelector('#st-form input[name=kind]:checked').value; $('out').hidden = false;
   });
   $('btn').addEventListener('click', function () {
     if (timer) { halt(); show(120); return; }
-    end = Date.now() + 120000; $('done').hidden = true; $('btn').textContent = STOP; show(120);
+    end = Date.now() + 120000; happy(false); $('btn').textContent = STOP; show(120);
     timer = setInterval(function () {
       var s = Math.max(0, Math.ceil((end - Date.now()) / 1000)); show(s);
-      if (!s) { halt(); $('done').hidden = false; }
+      if (!s) { halt(); happy(true); }
     }, 250);
   });
+  show(120);
 })();
 </script>
