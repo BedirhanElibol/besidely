@@ -1,0 +1,21 @@
+<script>
+// Main address only: opens the visitor's own language. No location is read; a language picked by hand is kept in this browser.
+// Crawlers stay on the Turkish page so it keeps its own search entry.
+(function () {
+  var home = { {% for x in site.data.home %}{{ x[0] | jsonify }}: {{ x[1].home | relative_url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %} };
+  if (/bot|crawl|spider|slurp|preview|facebookexternalhit|whatsapp|lighthouse|inspectiontool/i.test(navigator.userAgent)) return;
+  var pick = null;
+  try { pick = localStorage.getItem('besidely-lang'); } catch (e) {}
+  if (!home.hasOwnProperty(pick)) {
+    if (document.referrer.indexOf(location.origin + home.tr) === 0) return; // already browsing the site
+    pick = 'en';
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+    for (var i = 0; i < list.length; i++) {
+      var c = list[i].toLowerCase().split('-')[0];
+      if (c === 'pt') c = 'pt-br';
+      if (home.hasOwnProperty(c)) { pick = c; break; }
+    }
+  }
+  if (pick !== 'tr') location.replace(home[pick] + location.search + location.hash);
+})();
+</script>

@@ -3,6 +3,9 @@
 <!DOCTYPE html>
 <html lang="{{ page.lang }}">
 <head>
+{%- if page.url == "/" %}
+{% include lang-pick.html %}
+{%- endif %}
 {% include head.html %}
 <meta name="theme-color" content="#FFD35C">
 </head>
@@ -82,6 +85,10 @@
 </section>
 {% include footer.html %}
 <script>
+document.querySelector('.langs ul').addEventListener('click', function (e) {
+  var a = e.target.closest('a');
+  if (a) try { localStorage.setItem('besidely-lang', a.lang.toLowerCase()); } catch (x) {}
+});
 (function () {
   var v = document.getElementById('v'), b = document.getElementById('v-btn');
   var ch = [].slice.call(document.querySelectorAll('.chapters button'));
