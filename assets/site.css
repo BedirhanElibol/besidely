@@ -120,3 +120,4 @@ circle.nilo-dot{fill:var(--ink)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .langs summary::after{content:"";width:8px;height:8px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
 .shots img{box-shadow:0 0 0 1.5px rgba(17,20,19,.16)}
+@media(max-width:400px){.hero h1{font-size:12vw}.nav{gap:12px}.langs summary{padding:0 14px}.no p{font-size:12vw}}
